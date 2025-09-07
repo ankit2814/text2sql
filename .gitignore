@@ -1,0 +1,23 @@
+# This command creates the .gitignore file and adds the content all at once
+cat > .gitignore << EOL
+# Python cache files
+__pycache__/
+*.pyc
+
+# Virtual environment folders
+.env
+venv/
+env/
+
+# IDE/Editor folders
+.vscode/
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+
+# Local model checkpoints (we don't upload these)
+t5-small-text-to-sql-model/
+t5-base-text-to-sql-model/
+EOL
